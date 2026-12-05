@@ -5,7 +5,7 @@
 # Tiny Checkers — the strongest checkers engine in 4 KB of Python
 
 A bitboard alpha-beta checkers engine (English draughts) in a single
-`main.py` (3,437 bytes, Python 3.13, standard library only). It plays the
+`main.py` (4,081 bytes, Python 3.13, standard library only). It plays the
 house ladder through the env at `MAKEFUN_ENV_URL`: transposition table with
 mate-distance correction, killer + history move ordering, capture
 quiescence, and iterative deepening to a fixed 18,000-node budget per move
