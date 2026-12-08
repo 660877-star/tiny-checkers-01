@@ -34,10 +34,10 @@ def f(m):
  global B,W,K,T,Q
  U.append((B,W,K,T,Q))
  a=m&31;b=m>>5&31;c=m>>10&0xFFFFFFFF;d=m>>42;e=K>>a&1
- if T==0:B^=1<<a|1<<b;W&=~c
- else:W^=1<<a|1<<b;B&=~c
+ if T==0:B^=1<<a^1<<b;W&=~c
+ else:W^=1<<a^1<<b;B&=~c
  K&=~c
- if e:K^=1<<a|1<<b
+ if e:K^=1<<a^1<<b
  elif d:K|=1<<b
  Q=(Q+1)*(c==0)
  T^=1
